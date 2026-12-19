@@ -2,7 +2,7 @@
 
 Roles where the employer says, in its own posting, that it sponsors a visa for the job. Each row quotes that sentence. In the UK, Europe, Canada, the US, Australia, Singapore, the UAE and wherever else an employer offers it. Posted in the last 30 days, from company career sites and job boards. **224 roles** right now.
 
-Last updated: 2026-12-18 21:59:54 UTC
+Last updated: 2026-12-19 05:13:58 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=visa-sponsorship-jobs). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply. Sponsorship can still depend on the visa type and your situation, so read the posting before you apply.
 
