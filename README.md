@@ -2,13 +2,14 @@
 
 Roles where the employer says, in its own posting, that it sponsors a visa for the job. Each row quotes that sentence. In the UK, Europe, Canada, the US, Australia, Singapore, the UAE and wherever else an employer offers it. Posted in the last 30 days, from company career sites and job boards. **231 roles** right now.
 
-Last updated: 2026-12-21 05:41:55 UTC
+Last updated: 2026-12-21 15:23:02 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=visa-sponsorship-jobs). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply. Sponsorship can still depend on the visa type and your situation, so read the posting before you apply.
 
 | Company | Role | Place | What the employer says | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
 | Clera | Senior Data Integration Engineer | United States | "Visa sponsorship is available." | 2026-12-21 | [View and apply](https://jobsfrontrunner.com/jobs/clera-senior-data-integration-engineer-1bdkf?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
+| Monzo | Principal, Business Borrowing & Underwriting | London, United Kingdom | "We can sponsor visas." | 2026-12-21 | [View and apply](https://jobsfrontrunner.com/jobs/monzo-principal-business-borrowing-underwriting-1vkaz?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | True Talent Solutions Partners | Deployment Strategist | San Francisco, United States | "Visa sponsorship is available." | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/true-talent-solutions-partners-deployment-strategist-1varh?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Clera | Operations Lead | New York, United States | "Visa sponsorship is available." | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/clera-operations-lead-19a8d?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Clera | Product Engineer | Berlin, Germany · Берлин, Germany · San Francisco, United States · Munich, Germany | "Visa sponsorship is available." | 2026-12-20 | [View and apply](https://jobsfrontrunner.com/jobs/clera-product-engineer-135pw?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
@@ -153,7 +154,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Ford Motor Company | Mechanical Test Engineer | Long Beach, United States | "Visa sponsorship is available for this position." | 2026-12-10 | [View and apply](https://jobsfrontrunner.com/jobs/ford-motor-company-mechanical-test-engineer-1nbih?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | N8n IO | Partner Manager OEM | Berlin, Germany | "We can sponsor visas to Germany;" | 2026-12-10 | [View and apply](https://jobsfrontrunner.com/jobs/n8n-io-partner-manager-oem-1n3q5?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | People Culture Talent | Security Engineer Lead | San Francisco, United States | "Visa sponsorship available." | 2026-12-10 | [View and apply](https://jobsfrontrunner.com/jobs/people-culture-talent-security-engineer-lead-1mxvu?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
-| Monzo | Android Engineer | United Kingdom | "We can sponsor visas." | 2026-12-09 | [View and apply](https://jobsfrontrunner.com/jobs/monzo-android-engineer-1ng4b?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
+| Monzo | Android Engineer | London, United Kingdom | "We can sponsor visas." | 2026-12-09 | [View and apply](https://jobsfrontrunner.com/jobs/monzo-android-engineer-1ng4b?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Forever New Clothing | Senior Merchandise Planner | Melbourne, Australia | "Visa sponsorship and relocation support may be available for the right international candidate." | 2026-12-09 | [View and apply](https://jobsfrontrunner.com/jobs/forever-new-clothing-senior-merchandise-planner-1m3tm?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Verkada | Senior Software Engineer - Command Connector | San Mateo, United States | "We do sponsor and take over sponsorship of employment visas for this role." | 2026-12-09 | [View and apply](https://jobsfrontrunner.com/jobs/verkada-senior-software-engineer-command-connector-1loid?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Clera | Principal AI Architect | set countries, United States | "Visa sponsorship is available." | 2026-12-09 | [View and apply](https://jobsfrontrunner.com/jobs/clera-principal-ai-architect-1cuhj?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
@@ -237,7 +238,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Ford | Staff Systems Engineer, IVI Software | Palo Alto, United States | "Visa sponsorship is available for this position." | 2026-12-01 | [View and apply](https://jobsfrontrunner.com/jobs/ford-staff-systems-engineer-ivi-software-1bzce?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | OpenArt AI | Senior Manager, Influencer Marketing | San Carlos, United States | "Visa sponsorship available.A significant influencer marketing budget and the ability to decide how we use it." | 2026-12-01 | [View and apply](https://jobsfrontrunner.com/jobs/openart-ai-senior-manager-influencer-marketing-1d6bx?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | Caterpillar | Autonomy Systems Engineer | Irving, United States | "Visa sponsorship is available for this position." | 2026-12-01 | [View and apply](https://jobsfrontrunner.com/jobs/caterpillar-autonomy-systems-engineer-1d46g?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
-| N8n | GTM Engineer | Germany · United Kingdom · Poland · Bulgaria · Portugal · Spain | "We can sponsor visas to Germany;" | 2026-11-30 | [View and apply](https://jobsfrontrunner.com/jobs/n8n-gtm-engineer-1f30i?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 | True Talent Solutions Partners | Senior Software Engineer | San Francisco, United States | "Visa sponsorship is available." | - | [View and apply](https://jobsfrontrunner.com/jobs/true-talent-solutions-partners-senior-software-engineer-1k58n?utm_source=github&utm_medium=api&utm_campaign=visa-sponsorship-jobs) |
 
 ---
